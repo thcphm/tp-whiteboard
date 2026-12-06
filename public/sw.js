@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bang-trang-shell-v1';
+const CACHE_NAME = 'tp-whiteboard-shell-v1';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

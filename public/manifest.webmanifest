@@ -1,7 +1,7 @@
 {
-  "name": "Bảng Trắng",
-  "short_name": "Bảng Trắng",
-  "description": "Bảng trắng cá nhân đồng bộ máy tính và điện thoại qua Wi-Fi nội bộ",
+  "name": "TP Whiteboard",
+  "short_name": "TP Whiteboard",
+  "description": "TP Whiteboard: bảng trắng cá nhân đồng bộ máy tính và điện thoại qua Wi-Fi nội bộ",
   "start_url": "/",
   "display": "standalone",
   "orientation": "any",

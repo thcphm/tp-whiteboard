@@ -87,7 +87,7 @@ export function MobileListView({
     <div className="mobile-list-shell">
       {syncStatus === 'auth_error' && (
         <div className="auth-banner">
-          Mã kết nối đã thay đổi hoặc hết hạn. Hãy mở app <strong>Bảng Trắng</strong> trên máy tính, bấm{' '}
+          Mã kết nối đã thay đổi hoặc hết hạn. Hãy mở app <strong>TP Whiteboard</strong> trên máy tính, bấm{' '}
           <strong>Kết nối điện thoại</strong> và quét lại mã QR mới để tiếp tục đồng bộ.
         </div>
       )}

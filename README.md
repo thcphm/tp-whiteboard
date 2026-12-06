@@ -1,4 +1,4 @@
-# Bảng Trắng
+# TP Whiteboard
 
 Ứng dụng bảng trắng cá nhân trên Windows (Electron) kèm bản điện thoại (PWA) đồng bộ trực tiếp qua mạng Wi-Fi nội bộ, không cần tài khoản hay dịch vụ đám mây.
 

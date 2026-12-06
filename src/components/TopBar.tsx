@@ -55,7 +55,7 @@ export function TopBar({
       <div className="topbar-left">
         <div className="brand">
           <img src="/icons/icon.svg" alt="" className="brand-icon" />
-          <span className="brand-title">Bảng Trắng</span>
+          <span className="brand-title">TP Whiteboard</span>
         </div>
 
         <div className="search-wrap">

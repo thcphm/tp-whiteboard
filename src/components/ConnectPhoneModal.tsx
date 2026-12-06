@@ -95,7 +95,7 @@ export function ConnectPhoneModal({ open, onClose, onTokenRotated }: ConnectPhon
         {info ? (
           <>
             <div className="qr-panel">
-              {qrDataUrl && <img src={qrDataUrl} alt="Mã QR kết nối Bảng Trắng" className="qr-img" />}
+              {qrDataUrl && <img src={qrDataUrl} alt="Mã QR kết nối TP Whiteboard" className="qr-img" />}
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
                 <div className="sync-pill" style={{ alignSelf: 'flex-start' }}>
                   <span className={`sync-dot ${info.connectedDevices > 0 ? 'synced' : 'offline'}`} />

@@ -1,7 +1,8 @@
 {
-  "name": "bang-trang",
+  "name": "tp-whiteboard",
   "version": "1.0.0",
-  "description": "Bang trang ca nhan dong bo may tinh va dien thoai qua Wi-Fi noi bo",
+  "author": "thcphm <336120901+thcphm@users.noreply.github.com>",
+  "description": "TP Whiteboard: ung dung bang trang ca nhan dong bo may tinh va dien thoai qua Wi-Fi noi bo",
   "main": "dist-electron/electron/main.js",
   "scripts": {
     "dev:web": "vite",
@@ -15,8 +16,8 @@
     "pack:win": "npm run build && cross-env CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --win portable"
   },
   "build": {
-    "appId": "com.thcphm.bangtrang",
-    "productName": "Bảng Trắng",
+    "appId": "com.thcphm.tpwhiteboard",
+    "productName": "TP Whiteboard",
     "directories": {
       "output": "release"
     },
@@ -33,6 +34,9 @@
       "target": "portable",
       "icon": "public/icons/icon-512.png",
       "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "TP Whiteboard.exe"
     }
   },
   "dependencies": {

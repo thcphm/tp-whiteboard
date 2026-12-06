@@ -1,4 +1,4 @@
-# Thiết kế: Ứng dụng Bảng Trắng Cá Nhân (Windows Desktop + Mobile PWA)
+# Thiết kế: TP Whiteboard — Ứng dụng Bảng Trắng Cá Nhân (Windows Desktop + Mobile PWA)
 
 ## 1. Mục tiêu và Lý do
 Người dùng cần một ứng dụng cá nhân hoạt động giống như một chiếc **bảng thông tin / bảng trắng vật lý** treo trước mặt để:

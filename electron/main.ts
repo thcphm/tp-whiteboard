@@ -71,11 +71,11 @@ function createTray(): void {
   const trayIconPath = path.join(getIconsDir(), 'tray.png');
   const icon = nativeImage.createFromPath(trayIconPath);
   tray = new Tray(icon);
-  tray.setToolTip('Bảng Trắng - Đang chạy đồng bộ Wi-Fi');
+  tray.setToolTip('TP Whiteboard - Đang chạy đồng bộ Wi-Fi');
 
   const menu = Menu.buildFromTemplate([
     {
-      label: 'Mở Bảng Trắng',
+      label: 'Mở TP Whiteboard',
       click: () => showMainWindow(),
     },
     {
@@ -114,7 +114,7 @@ async function createMainWindow(port: number, pairToken: string): Promise<void> 
     height: 880,
     minWidth: 900,
     minHeight: 620,
-    title: 'Bảng Trắng',
+    title: 'TP Whiteboard',
     backgroundColor: '#F7F8FA',
     icon: windowIconPath,
     autoHideMenuBar: true,

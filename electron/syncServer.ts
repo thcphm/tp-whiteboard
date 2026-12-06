@@ -205,7 +205,7 @@ export class SyncServer {
     }
 
     if (reqUrl.pathname === '/api/health' && req.method === 'GET') {
-      this.sendJson(res, 200, { ok: true, name: 'Bảng Trắng', connectedDevices: this.getRemoteClientsCount() });
+      this.sendJson(res, 200, { ok: true, name: 'TP Whiteboard', connectedDevices: this.getRemoteClientsCount() });
       return;
     }
 
