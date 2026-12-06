@@ -193,8 +193,11 @@ export function WhiteboardCanvas(props: WhiteboardCanvasProps) {
     const stageRect = stage.getBoundingClientRect();
     const safeZoom = zoom > 0 ? zoom : 1;
 
+    const vpHeight = viewportRef.current?.getBoundingClientRect().height ?? 0;
+    const minStageHeight = Math.max(BOARD_MIN_HEIGHT, Math.ceil((vpHeight - 24) / safeZoom));
+
     const nextMap = new Map<string, Rect>();
-    let maxBottom = BOARD_MIN_HEIGHT;
+    let maxBottom = minStageHeight;
 
     const items = stage.querySelectorAll<HTMLElement>('[data-board-item]');
     for (const el of items) {
